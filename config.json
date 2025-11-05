@@ -1,0 +1,128 @@
+{
+  "disciplines": [
+    {
+      "course": 1,
+      "date_end": "",
+      "date_start": "",
+      "description": "Шаблон первой дисциплины для заполнения преподавателем",
+      "directory": "discipline1",
+      "groups": {
+        "all_groups": [
+          "Group-A",
+          "Group-B"
+        ],
+        "categories": [
+          {
+            "groups": [
+              "Group-A"
+            ],
+            "id": "category_a",
+            "name": "Category A"
+          },
+          {
+            "groups": [
+              "Group-B"
+            ],
+            "id": "category_b",
+            "name": "Category B"
+          }
+        ]
+      },
+      "id": "discipline1",
+      "name": "Дисциплина 1",
+      "semester": "fall",
+      "topics": {
+        "auto_discover": true,
+        "custom_order": [],
+        "pattern": "\\d{2}_\\w+\\.md$"
+      }
+    },
+    {
+      "course": 1,
+      "date_end": "",
+      "date_start": "",
+      "description": "Шаблон второй дисциплины для заполнения преподавателем",
+      "directory": "discipline2",
+      "groups": {
+        "all_groups": [
+          "Group-C",
+          "Group-D"
+        ],
+        "categories": [
+          {
+            "groups": [
+              "Group-C"
+            ],
+            "id": "category_c",
+            "name": "Category C"
+          },
+          {
+            "groups": [
+              "Group-D"
+            ],
+            "id": "category_d",
+            "name": "Category D"
+          }
+        ]
+      },
+      "id": "discipline2",
+      "name": "Дисциплина 2",
+      "semester": "spring",
+      "topics": {
+        "auto_discover": true,
+        "custom_order": [],
+        "pattern": "\\d{2}_\\w+\\.md$"
+      }
+    },
+    {
+      "course": 2,
+      "date_end": "",
+      "date_start": "",
+      "description": "Шаблон третьей дисциплины для заполнения преподавателем",
+      "directory": "discipline3",
+      "groups": {
+        "all_groups": [
+          "Group-E",
+          "Group-F"
+        ],
+        "categories": [
+          {
+            "groups": [
+              "Group-E"
+            ],
+            "id": "category_e",
+            "name": "Category E"
+          },
+          {
+            "groups": [
+              "Group-F"
+            ],
+            "id": "category_f",
+            "name": "Category F"
+          }
+        ]
+      },
+      "id": "discipline3",
+      "name": "Дисциплина 3",
+      "semester": "fall",
+      "topics": {
+        "auto_discover": true,
+        "custom_order": [],
+        "pattern": "\\d{2}_\\w+\\.md$"
+      }
+    }
+  ],
+  "metadata": {
+    "description": "Система отслеживания прогресса обучения - шаблон",
+    "teacher": "Преподаватель",
+    "title": "Учебные материалы",
+    "version": "1.0"
+  },
+  "ui": {
+    "default_discipline": "discipline1",
+    "default_filter": "all",
+    "show_links": true,
+    "show_statistics": true,
+    "theme": "light"
+  }
+}

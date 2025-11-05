@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Виртуальные окружения
+venv/
+env/
+ENV/
+.venv
+
+# Flask специфичные
+instance/
+.webassets-cache
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE и редакторы
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Логи и временные файлы
+*.log
+logs/
+temp/
+tmp/
+*.tmp
+
+# Персональные данные и отчеты
+reports/*.md
+progress/*.md
+progress/*.json
+backup/
+*.backup
+
+# Секреты и конфигурации
+.env
+.env.local
+secrets.json
+config.local.json
+
+# OS специфичные
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# Тестовые данные
+test_data/
+test_output/
